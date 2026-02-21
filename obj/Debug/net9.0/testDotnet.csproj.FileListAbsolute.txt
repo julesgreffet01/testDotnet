@@ -12,3 +12,4 @@ J:\code\C#\testDotnet\obj\Debug\net9.0\refint\testDotnet.dll
 J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.pdb
 J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.genruntimeconfig.cache
 J:\code\C#\testDotnet\obj\Debug\net9.0\ref\testDotnet.dll
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.sourcelink.json
