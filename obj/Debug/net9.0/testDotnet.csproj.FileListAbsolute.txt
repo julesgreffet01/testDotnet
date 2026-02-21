@@ -1,0 +1,14 @@
+J:\code\C#\testDotnet\bin\Debug\net9.0\testDotnet.exe
+J:\code\C#\testDotnet\bin\Debug\net9.0\testDotnet.deps.json
+J:\code\C#\testDotnet\bin\Debug\net9.0\testDotnet.runtimeconfig.json
+J:\code\C#\testDotnet\bin\Debug\net9.0\testDotnet.dll
+J:\code\C#\testDotnet\bin\Debug\net9.0\testDotnet.pdb
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.GeneratedMSBuildEditorConfig.editorconfig
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.AssemblyInfoInputs.cache
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.AssemblyInfo.cs
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.csproj.CoreCompileInputs.cache
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.dll
+J:\code\C#\testDotnet\obj\Debug\net9.0\refint\testDotnet.dll
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.pdb
+J:\code\C#\testDotnet\obj\Debug\net9.0\testDotnet.genruntimeconfig.cache
+J:\code\C#\testDotnet\obj\Debug\net9.0\ref\testDotnet.dll
